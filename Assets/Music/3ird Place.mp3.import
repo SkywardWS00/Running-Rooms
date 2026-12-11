@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cmrfsbj8t320p"
+path="res://.godot/imported/3ird Place.mp3-2ebb83142df1b93e50ea4e59b019e8c5.mp3str"
+
+[deps]
+
+source_file="res://Assets/Music/3ird Place.mp3"
+dest_files=["res://.godot/imported/3ird Place.mp3-2ebb83142df1b93e50ea4e59b019e8c5.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
