@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://bclsojbvyxdtq"]
+
+[ext_resource type="PackedScene" uid="uid://b7lw5x3gb11gb" path="res://Scenes/player.tscn" id="1_4flbx"]
+
+[node name="Player" unique_id=265649221 instance=ExtResource("1_4flbx")]
+
+[node name="AnimatedSprite2D" parent="." index="0" unique_id=1306514545]
+frame = 0
+frame_progress = 0.0

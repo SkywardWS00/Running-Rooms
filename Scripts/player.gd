@@ -2,10 +2,15 @@ extends CharacterBody2D
 
 @onready var animated_sprite: AnimatedSprite2D = $AnimatedSprite2D
 
-const SPEED = 300.0
-const JUMP_VELOCITY = -400.0
+const SPEED = 140.0
+const JUMP_VELOCITY = -300.0
 
-#the video i used for this dash system is https://www.youtube.com/shorts/29dZ1eLWbF4
+# You were missing this part
+const GRAVITY = 700
+const WALL_SLIDE_GRAVITY = 150
+const WALL_JUMP_PUSH = 2000
+
+# the video i used for this dash system is https://www.youtube.com/shorts/29dZ1eLWbF4
 const DASH_SPEED = 500.0
 const DASH_DURATION = 0.2
 const DASH_COOLDOWN = 0.5
@@ -16,7 +21,6 @@ var dash_cooldown_timer = 0.0
 var can_dash = true
 var dash_direction = 0
 var has_air_dashed = false
-
 
 func _physics_process(delta: float) -> void:
 	
@@ -39,7 +43,7 @@ func _physics_process(delta: float) -> void:
 		move_and_slide()
 		return
 	
-	var direction = Input.get_axis("move_left", "move_right")
+	var direction = Input.get_axis("ui_left", "ui_right")
 	
 	velocity.x = direction * SPEED
 	
@@ -65,7 +69,7 @@ func _physics_process(delta: float) -> void:
 		
 		is_dashing = true
 		dash_timer = DASH_DURATION
-		can dash = false
+		can_dash = false
 		
 		if direction != 0:
 			dash_direction = direction
