@@ -65,7 +65,7 @@ radius = 42.0
 height = 138.0
 
 [node name="Player" type="CharacterBody2D" unique_id=265649221]
-collision_mask = 3
+collision_layer = 2
 script = ExtResource("1_cvnsp")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1306514545]

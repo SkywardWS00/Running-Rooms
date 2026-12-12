@@ -1,20 +1,23 @@
 [gd_scene format=3 uid="uid://bvndr7v782l7b"]
 
-[ext_resource type="Script" uid="uid://bhhnmm3iy4a4" path="res://Scripts/alwater.gd" id="1_awojd"]
+[ext_resource type="Script" uid="uid://cfret48n4ew2f" path="res://Scripts/alwaters.gd" id="1_awojd"]
 [ext_resource type="Texture2D" uid="uid://mbsoghgrew7y" path="res://Assets/Sprites/pixilart-drawing-64x.png" id="1_jb3oa"]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_cvnsp"]
-size = Vector2(24, 56)
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_jb3oa"]
+size = Vector2(26, 55)
 
-[node name="alwater" type="Node2D" unique_id=1919945683]
+[node name="alwater" type="Area2D" unique_id=378769176]
 script = ExtResource("1_awojd")
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1400584782]
-position = Vector2(1, -1)
-scale = Vector2(0.047363278, 0.05395508)
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1780840619]
+position = Vector2(1.999999, 1.9073486e-06)
+scale = Vector2(0.05029297, 0.05346681)
 texture = ExtResource("1_jb3oa")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1507385166]
-light_mask = 2
-position = Vector2(1, -1)
-shape = SubResource("RectangleShape2D_cvnsp")
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=510965226]
+position = Vector2(2, -0.5)
+shape = SubResource("RectangleShape2D_jb3oa")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=734554822]
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
