@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="Running-Rooms"
-run/main_scene="uid://cgbn31400t6f4"
+run/main_scene="uid://cvo75y1fqscwu"
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://icon.svg"
 

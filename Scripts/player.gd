@@ -3,9 +3,10 @@ extends CharacterBody2D
 @onready var dash: Timer = $dash
 @onready var animated_sprite: AnimatedSprite2D = $AnimatedSprite2D
 
-const JUMP_VELOCITY = -400.0
+const JUMP_VELOCITY = -500.0
 
-var SPEED = 140.0
+var SPEED = 300.0
+
 
 func _physics_process(delta: float) -> void:
 	
@@ -35,7 +36,7 @@ func _physics_process(delta: float) -> void:
 		
 	if Input.is_action_just_pressed("dash"):
 		$dash.start()
-		SPEED *= 3.5
+		SPEED *= 5
 		velocity.x = direction * SPEED
 		clamp(direction, direction, direction) 
 
@@ -43,6 +44,6 @@ func _physics_process(delta: float) -> void:
 
 func _on_dash_timeout() -> void:
 	var direction := Input.get_axis("left", "right")
-	SPEED = 140.0
+	SPEED = 300.0
 	velocity.x = direction * SPEED
 	clamp(direction, -1, 1)

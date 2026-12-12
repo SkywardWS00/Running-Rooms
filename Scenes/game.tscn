@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://cvo75y1fqscwu"]
 
-[ext_resource type="PackedScene" uid="uid://b7lw5x3gb11gb" path="res://Scenes/player.tscn" id="1_ebmjs"]
+[ext_resource type="PackedScene" uid="uid://bclsojbvyxdtq" path="res://Scenes/player.tscn" id="1_ebmjs"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_dq46i"]
 

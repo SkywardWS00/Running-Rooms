@@ -1,4 +1,4 @@
-[gd_scene format=3 uid="uid://b7lw5x3gb11gb"]
+[gd_scene format=3 uid="uid://bclsojbvyxdtq"]
 
 [ext_resource type="Script" uid="uid://dv8c7ipj7sxy7" path="res://Scripts/player.gd" id="1_cvnsp"]
 [ext_resource type="Texture2D" uid="uid://ofsl70hnjo3p" path="res://Assets/Sprites/Char Set.png" id="2_6t5aa"]
@@ -70,3 +70,8 @@ frame_progress = 0.23394787
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2034026947]
 position = Vector2(3, -9)
 shape = SubResource("CapsuleShape2D_7a0x2")
+
+[node name="dash" type="Timer" parent="." unique_id=2007826285]
+wait_time = 0.12
+
+[connection signal="timeout" from="dash" to="." method="_on_dash_timeout"]
