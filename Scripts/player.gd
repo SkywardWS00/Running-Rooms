@@ -47,7 +47,7 @@ func _physics_process(delta: float) -> void:
 		return
 	
 	var direction = Input.get_axis("left", "right")
-	
+	# Attempted to move line 49 & 51 and seems to fix cooldown issue but causes teleportation
 	velocity.x = direction * SPEED
 	
 	if not is_on_floor():
@@ -119,3 +119,4 @@ func _physics_process(delta: float) -> void:
 # this was supposed to be in physics process but had to be deleted i keep them here just in case
 #	if not is_on_floor():
 #		velocity += get_gravity() * delta
+# Placed in the above, no clue what it does
