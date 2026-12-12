@@ -7,3 +7,8 @@
 [node name="AnimatedSprite2D" parent="." index="0" unique_id=1306514545]
 frame = 0
 frame_progress = 0.0
+
+[node name="dash" type="Timer" parent="." index="2" unique_id=61323879]
+wait_time = 0.12
+
+[connection signal="timeout" from="dash" to="." method="_on_dash_timeout"]
