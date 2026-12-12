@@ -7,6 +7,7 @@
 size = Vector2(26, 55)
 
 [node name="alwater" type="Area2D" unique_id=378769176]
+collision_mask = 2
 script = ExtResource("1_awojd")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1780840619]
@@ -15,6 +16,7 @@ scale = Vector2(0.05029297, 0.05346681)
 texture = ExtResource("1_jb3oa")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=510965226]
+light_mask = 2
 position = Vector2(2, -0.5)
 shape = SubResource("RectangleShape2D_jb3oa")
 

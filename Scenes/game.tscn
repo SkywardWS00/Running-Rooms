@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://bclsojbvyxdtq" path="res://Scenes/player.tscn" id="1_ebmjs"]
 [ext_resource type="Script" uid="uid://dl1xskwpmddj4" path="res://Scripts/manager.gd" id="1_qxrlw"]
+[ext_resource type="PackedScene" uid="uid://bvndr7v782l7b" path="res://Scenes/alwater.tscn" id="3_wrm1d"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_dq46i"]
 
@@ -21,3 +22,6 @@ script = ExtResource("1_qxrlw")
 position = Vector2(-2, 195)
 shape = SubResource("WorldBoundaryShape2D_dq46i")
 debug_color = Color(0.7602261, 3.9563478e-05, 0.5756146, 0.41960785)
+
+[node name="alwater" parent="." unique_id=378769176 instance=ExtResource("3_wrm1d")]
+position = Vector2(229, 107)
