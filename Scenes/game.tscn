@@ -1,10 +1,15 @@
 [gd_scene format=3 uid="uid://cvo75y1fqscwu"]
 
 [ext_resource type="PackedScene" uid="uid://bclsojbvyxdtq" path="res://Scenes/player.tscn" id="1_ebmjs"]
+[ext_resource type="Script" uid="uid://dl1xskwpmddj4" path="res://Scripts/manager.gd" id="1_qxrlw"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_dq46i"]
 
 [node name="Game" type="Node2D" unique_id=727804342]
+
+[node name="manager" type="Node" parent="." unique_id=95808285]
+unique_name_in_owner = true
+script = ExtResource("1_qxrlw")
 
 [node name="Player" parent="." unique_id=265649221 instance=ExtResource("1_ebmjs")]
 

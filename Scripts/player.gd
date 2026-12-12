@@ -17,10 +17,15 @@ func _physics_process(delta: float) -> void:
 	
 	if not is_on_floor():
 		velocity += get_gravity() * delta
+		animated_sprite.play("Jump")
 	
 	# Resets jump counter
 	if is_on_floor():
 		jump = 0
+		if direction == 0:
+			animated_sprite.play("Idle")
+		if direction != 0:
+			animated_sprite.play("Moving")
 
 	# Handles jump.
 	if Input.is_action_just_pressed("jump"):
@@ -38,10 +43,6 @@ func _physics_process(delta: float) -> void:
 	if direction < 0:
 		animated_sprite.flip_h = true
 	
-	if direction == 0:
-		animated_sprite.play("Idle")
-	else:
-		animated_sprite.play("Moving")
 	# Dash
 	if Input.is_action_just_pressed("dash"):
 		if dashav == true:

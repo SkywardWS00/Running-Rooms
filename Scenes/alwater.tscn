@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://bvndr7v782l7b"]
+
+[ext_resource type="Script" uid="uid://bhhnmm3iy4a4" path="res://Scripts/alwater.gd" id="1_awojd"]
+[ext_resource type="Texture2D" uid="uid://mbsoghgrew7y" path="res://Assets/Sprites/pixilart-drawing-64x.png" id="1_jb3oa"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_cvnsp"]
+size = Vector2(24, 56)
+
+[node name="alwater" type="Node2D" unique_id=1919945683]
+script = ExtResource("1_awojd")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1400584782]
+position = Vector2(1, -1)
+scale = Vector2(0.047363278, 0.05395508)
+texture = ExtResource("1_jb3oa")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1507385166]
+light_mask = 2
+position = Vector2(1, -1)
+shape = SubResource("RectangleShape2D_cvnsp")
