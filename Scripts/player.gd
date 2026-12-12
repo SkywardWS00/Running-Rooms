@@ -28,7 +28,9 @@ func _physics_process(delta: float) -> void:
 			animated_sprite.play("Moving")
 
 	# Handles jump.
+	
 	if Input.is_action_just_pressed("jump"):
+		#manager.jump()
 		if jump == 0 and is_on_floor:
 			velocity.y = JUMP_VELOCITY
 			jump += 1
