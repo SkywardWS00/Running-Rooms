@@ -3,41 +3,25 @@
 [ext_resource type="PackedScene" uid="uid://bclsojbvyxdtq" path="res://Scenes/player.tscn" id="1_ebmjs"]
 [ext_resource type="Script" uid="uid://dl1xskwpmddj4" path="res://Scripts/manager.gd" id="1_qxrlw"]
 [ext_resource type="PackedScene" uid="uid://bvndr7v782l7b" path="res://Scenes/alwater.tscn" id="3_wrm1d"]
-[ext_resource type="Script" uid="uid://cfret48n4ew2f" path="res://Scripts/alwaters.gd" id="1_qxrlw"]
-[ext_resource type="Texture2D" uid="uid://mbsoghgrew7y" path="res://Assets/Sprites/pixilart-drawing-64x.png" id="2_wrm1d"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_dq46i"]
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_jb3oa"]
-size = Vector2(26, 55)
 
 [node name="Game" type="Node2D" unique_id=727804342]
 
 [node name="manager" type="Node" parent="." unique_id=95808285]
 unique_name_in_owner = true
-[node name="alwater" type="Area2D" unique_id=378769176]
-collision_mask = 2
 script = ExtResource("1_qxrlw")
 
 [node name="alwater" parent="." unique_id=378769176 instance=ExtResource("3_wrm1d")]
 position = Vector2(221, -29)
 
 [node name="Player" parent="." unique_id=265649221 instance=ExtResource("1_ebmjs")]
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1780840619]
-position = Vector2(1.999999, 1.9073486e-06)
-scale = Vector2(0.05029297, 0.05346681)
-texture = ExtResource("2_wrm1d")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1760752903]
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=510965226]
-light_mask = 2
-position = Vector2(2, -0.5)
-shape = SubResource("RectangleShape2D_jb3oa")
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=524892890]
-[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=734554822]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=927144621]
 position = Vector2(-2, 195)
 shape = SubResource("WorldBoundaryShape2D_dq46i")
 debug_color = Color(0.7602261, 3.9563478e-05, 0.5756146, 0.41960785)
-[connection signal="body_entered" from="." to="." method="_on_body_entered"]

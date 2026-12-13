@@ -1,7 +1,6 @@
 [gd_scene format=3 uid="uid://bvndr7v782l7b"]
 
 [ext_resource type="Script" uid="uid://cfret48n4ew2f" path="res://Scripts/alwaters.gd" id="1_awojd"]
-[ext_resource type="Script" uid="uid://cmg3jcpwtgjo7" path="res://Scripts/alwaters.gd" id="1_awojd"]
 [ext_resource type="Texture2D" uid="uid://mbsoghgrew7y" path="res://Assets/Sprites/pixilart-drawing-64x.png" id="1_jb3oa"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_jb3oa"]
@@ -22,7 +21,9 @@ position = Vector2(2, -0.5)
 shape = SubResource("RectangleShape2D_jb3oa")
 
 [node name="Timer" type="Timer" parent="." unique_id=781608636]
-[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=734554822]
+wait_time = 5.0
+one_shot = true
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="ready" from="Timer" to="." method="_on_timer_ready"]
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
