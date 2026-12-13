@@ -3,8 +3,23 @@
 [ext_resource type="PackedScene" uid="uid://bclsojbvyxdtq" path="res://Scenes/player.tscn" id="1_ebmjs"]
 [ext_resource type="Script" uid="uid://dl1xskwpmddj4" path="res://Scripts/manager.gd" id="1_qxrlw"]
 [ext_resource type="PackedScene" uid="uid://bvndr7v782l7b" path="res://Scenes/alwater.tscn" id="3_wrm1d"]
+[ext_resource type="Texture2D" uid="uid://dxgpqmxk5h4ob" path="res://Assets/Textures/Grip map 3x2.png" id="4_3dryh"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_dq46i"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_wowpa"]
+texture = ExtResource("4_3dryh")
+1:1/size_in_atlas = Vector2i(25, 25)
+1:1/0 = 0
+31:1/size_in_atlas = Vector2i(25, 25)
+31:1/0 = 0
+61:1/size_in_atlas = Vector2i(25, 25)
+61:1/0 = 0
+1:29/size_in_atlas = Vector2i(25, 25)
+1:29/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_igxer"]
+sources/0 = SubResource("TileSetAtlasSource_wowpa")
 
 [node name="Game" type="Node2D" unique_id=727804342]
 
@@ -25,3 +40,7 @@ position = Vector2(221, -29)
 position = Vector2(-2, 195)
 shape = SubResource("WorldBoundaryShape2D_dq46i")
 debug_color = Color(0.7602261, 3.9563478e-05, 0.5756146, 0.41960785)
+
+[node name="TileMap" type="TileMap" parent="." unique_id=354380695]
+tile_set = SubResource("TileSet_igxer")
+format = 2
