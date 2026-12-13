@@ -20,6 +20,7 @@ light_mask = 2
 position = Vector2(2, -0.5)
 shape = SubResource("RectangleShape2D_jb3oa")
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=734554822]
+[node name="Timer" type="Timer" parent="." unique_id=781608636]
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

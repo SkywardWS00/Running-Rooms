@@ -12,6 +12,9 @@
 unique_name_in_owner = true
 script = ExtResource("1_qxrlw")
 
+[node name="alwater" parent="." unique_id=378769176 instance=ExtResource("3_wrm1d")]
+position = Vector2(221, -29)
+
 [node name="Player" parent="." unique_id=265649221 instance=ExtResource("1_ebmjs")]
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1760752903]
@@ -22,6 +25,3 @@ script = ExtResource("1_qxrlw")
 position = Vector2(-2, 195)
 shape = SubResource("WorldBoundaryShape2D_dq46i")
 debug_color = Color(0.7602261, 3.9563478e-05, 0.5756146, 0.41960785)
-
-[node name="alwater" parent="." unique_id=378769176 instance=ExtResource("3_wrm1d")]
-position = Vector2(229, 107)
