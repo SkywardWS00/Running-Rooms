@@ -3,7 +3,6 @@
 [ext_resource type="PackedScene" uid="uid://bclsojbvyxdtq" path="res://Scenes/player.tscn" id="1_ebmjs"]
 [ext_resource type="Script" uid="uid://dl1xskwpmddj4" path="res://Scripts/manager.gd" id="1_qxrlw"]
 [ext_resource type="PackedScene" uid="uid://bvndr7v782l7b" path="res://Scenes/alwater.tscn" id="3_wrm1d"]
-
 [ext_resource type="Texture2D" uid="uid://dxgpqmxk5h4ob" path="res://Assets/Textures/Grip map 3x2.png" id="4_3dryh"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_dq46i"]
@@ -21,9 +20,6 @@ texture = ExtResource("4_3dryh")
 
 [sub_resource type="TileSet" id="TileSet_igxer"]
 sources/0 = SubResource("TileSetAtlasSource_wowpa")
-
-[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_dq46i"]
-
 
 [node name="Game" type="Node2D" unique_id=727804342]
 

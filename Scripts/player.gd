@@ -9,6 +9,7 @@ const JUMP_VELOCITY = -500.0
 
 var SPEED = 300.0
 var dashav = true
+var dashanim = false
 var jump = 0
 var direction = Input.get_axis("left", "right")
 
@@ -45,6 +46,10 @@ func _physics_process(delta: float) -> void:
 				SPEED *= 5
 				velocity.x = direction * SPEED
 				dashav = false
+				dashanim = true
+				
+	if dashanim == true:
+		animated_sprite.play("Dashing")
 
 	# Avatar flip
 	if direction > 0:
@@ -63,6 +68,7 @@ func _on_dash_timeout() -> void:
 	$dashcd.start()
 	SPEED = 300.0
 	velocity.x = direction * SPEED
+	dashanim = false
 # Resets dashcd
 func _on_dashcd_timeout() -> void:
 	dashav = true
