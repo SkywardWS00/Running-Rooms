@@ -57,8 +57,7 @@ func _physics_process(delta: float) -> void:
 func refresh():
 	jump += 1
 	dashav = true
-	$dash.end()
-	$dashcd.end()
+
 	
 func _on_dash_timeout() -> void:
 	$dashcd.start()
