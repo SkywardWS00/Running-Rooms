@@ -28,8 +28,9 @@ func _physics_process(delta: float) -> void:
 			jump += 1
 	
 	if not is_on_floor():
-		velocity += get_gravity() * delta
 		animated_sprite.play("Jump")
+		if dashanim == false:
+			velocity += get_gravity() * delta
 	
 	# Resets jump counter
 	if is_on_floor():
@@ -62,7 +63,6 @@ func _physics_process(delta: float) -> void:
 func refresh():
 	jump += 1
 	dashav = true
-
 	
 func _on_dash_timeout() -> void:
 	$dashcd.start()
