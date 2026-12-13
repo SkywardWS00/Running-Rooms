@@ -61,7 +61,6 @@ func _physics_process(delta: float) -> void:
 	move_and_slide()
 	
 func refresh():
-	jump += 1
 	dashav = true
 	
 func _on_dash_timeout() -> void:

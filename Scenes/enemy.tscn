@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://bl5of1qmxcprj"]
+
+[node name="Enemy" type="CharacterBody2D" unique_id=595347331]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2061130282]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1672189623]
